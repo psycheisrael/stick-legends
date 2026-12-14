@@ -4,7 +4,8 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
 
 ## Features
 
-- **Fighters:** 20, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking and more.
+- **Fighters:** 36, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg).
+- **Secret fighters:** win any tournament to unlock MORT, the Reaper. Win a tournament on Hard or Master to unlock AURUM, a golden version of the fighter you won with.
 - **Difficulty:** 4 levels: Easy, Normal, Hard and Master.
 - **Matches:** best of three rounds, with a deciding third round if it's tied.
 - **Combat:** combo chains, plus a finisher for each fighter that does more than double damage.
