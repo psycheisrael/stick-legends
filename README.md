@@ -4,8 +4,14 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
 
 ## Features
 
-- **Fighters:** 38, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg).
+- **Fighters:** 39, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg), plus VEKTOR the cyborg.
 - **Gun fighters:** DUSTY the cowboy and SARGE the soldier shoot instead of punching. Every shot uses ammo, and you hold special to reload. Crouch to duck under standing shots. DUSTY's special is DEAD EYE: he marks six targets and fires at all of them. SARGE's special is an AIRSTRIKE: he throws a smoke marker and bombs fall on that spot.
+- **Cyborg:** VEKTOR is a heavy armoured machine. He has a laser eye, a rocket fist that flies out and comes back, a piston punch, and the HYPER BEAM special.
+- **Signature moves:** every fighter has two moves only they have, on back + punch and back + kick. They recharge after use, and two small boxes next to the meter light up when they're ready. Examples:
+  - SHADE the ninja throws a fan of shuriken, or vanishes into smoke and reappears wherever you steer him.
+  - KAEDE throws kunai and scatters caltrops. SARGE throws grenades and plants landmines. DUSTY throws dynamite and dodge-rolls through attacks.
+  - BATU calls down a rain of arrows. DUKE lassos rivals and pulls them in. DORIAN throws his shield, which comes back to him.
+  - Others power up, put on armour, heal, parry, or charge through attacks. The Move List shows them all.
 - **Secret fighters:** win any tournament to unlock MORT, the Reaper. Win a tournament on Hard or Master to unlock AURUM, a golden version of the fighter you won with.
 - **Difficulty:** 4 levels: Easy, Normal, Hard and Master.
 - **Matches:** best of three rounds, with a deciding third round if it's tied.
@@ -35,4 +41,4 @@ Open `index.html` in any modern browser. Nothing needs to be installed or built.
 | Special | H | L / Num3 | Y | SP |
 | Pause | Esc | | Start | Pause |
 
-To block, hold away from your opponent. Hold down + away to block low attacks. Press punch + kick together to throw.
+Hold back and press punch or kick for your signature moves. To block, hold away from your opponent. Hold down + away to block low attacks. Press punch + kick together to throw.
