@@ -4,11 +4,19 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
 
 ## Features
 
-- **Fighters:** 36, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg).
+- **Fighters:** 38, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg).
+- **Gun fighters:** DUSTY the cowboy and SARGE the soldier shoot instead of punching. Every shot uses ammo, and you hold special to reload. Crouch to duck under standing shots. DUSTY's special is DEAD EYE: he marks six targets and fires at all of them. SARGE's special is an AIRSTRIKE: he throws a smoke marker and bombs fall on that spot.
 - **Secret fighters:** win any tournament to unlock MORT, the Reaper. Win a tournament on Hard or Master to unlock AURUM, a golden version of the fighter you won with.
 - **Difficulty:** 4 levels: Easy, Normal, Hard and Master.
 - **Matches:** best of three rounds, with a deciding third round if it's tied.
 - **Combat:** combo chains, plus a finisher for each fighter that does more than double damage.
+- **Movement:** double-tap forward to dash and double-tap back to hop away. Press any button as you land to tech roll back up.
+- **Throws:** press punch + kick together up close to throw a rival who keeps blocking. Press punch + kick quickly when grabbed to break free. Touch has a P+K button.
+- **Pro techniques:**
+  - Tap away just before a hit lands to parry it and leave the attacker open.
+  - Hitting a rival while they wind up is a counter hit, which does extra damage.
+  - Knocking a rival into the wall bounces them back for more hits.
+  - Below 30% health you go into rage and hit harder.
 - **Specials:** a super move once your meter is full. Holding special charges the meter faster, but you take more damage while charging.
 - **Modes:** VS CPU, VS Player 2, Tournament, 2P Tournament, Gauntlet, Training and Move List.
 - **Phones:** a handheld-style touch controller, menus you can tap, and in-game tips plus a How to Play screen.
@@ -27,4 +35,4 @@ Open `index.html` in any modern browser. Nothing needs to be installed or built.
 | Special | H | L / Num3 | Y | SP |
 | Pause | Esc | | Start | Pause |
 
-To block, hold away from your opponent. Hold down + away to block low attacks.
+To block, hold away from your opponent. Hold down + away to block low attacks. Press punch + kick together to throw.
