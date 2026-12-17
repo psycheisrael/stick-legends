@@ -1,0 +1,23 @@
+{
+  "name": "stick-legends",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retro stick-figure fighting game",
+  "scripts": {
+    "build": "node scripts/build-www.mjs",
+    "sync": "npm run build && npx cap sync android",
+    "icons": "npx capacitor-assets generate --android",
+    "open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@fontsource/press-start-2p": "^5.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  }
+}

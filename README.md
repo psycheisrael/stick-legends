@@ -31,6 +31,8 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
 
 Open `index.html` in any modern browser. Nothing needs to be installed or built.
 
+There is also an Android app version. See [ANDROID.md](ANDROID.md) for how to build it and put it on Google Play.
+
 ## Controls
 
 | | Player 1 | Player 2 | Gamepad | Touch |

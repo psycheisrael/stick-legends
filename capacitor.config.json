@@ -1,0 +1,10 @@
+{
+  "appId": "io.github.psycheisrael.sticklegends",
+  "appName": "Stick Legends",
+  "webDir": "www",
+  "backgroundColor": "#14081f",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
