@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "queue": {
+      ".read": "auth != null",
+      ".indexOn": ["ts"],
+      "$uid": { ".write": "auth != null && (auth.uid === $uid || data.exists())" }
+    },
+    "rooms": { "$code": { ".read": "auth != null", ".write": "auth != null" } },
+    "matches": { "$mid": { ".read": "auth != null", ".write": "auth != null" } },
+    "relay": { "$mid": { ".read": "auth != null", ".write": "auth != null" } },
+    "tours": {
+      ".read": "auth != null",
+      ".indexOn": ["state"],
+      "$tid": { ".write": "auth != null" }
+    }
+  }
+}

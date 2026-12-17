@@ -34,4 +34,5 @@ html = html.replace('</body>', glue + '</body>');
 mkdirSync('www/fonts', {recursive: true});
 copyFileSync('node_modules/@fontsource/press-start-2p/files/press-start-2p-latin-400-normal.woff2', 'www/fonts/press-start-2p.woff2');
 writeFileSync('www/index.html', html);
+copyFileSync('fb.js', 'www/fb.js');
 console.log('www/ built');

@@ -23,8 +23,10 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
   - Hitting a rival while they wind up is a counter hit, which does extra damage.
   - Knocking a rival into the wall bounces them back for more hits.
   - Below 30% health you go into rage and hit harder.
+- **Online:** ranked 1v1 matches with rank tiers from Bronze to Legend, friend matches with a room code, 4 and 8-player online tournaments, and global leaderboards. Live matches connect the two players directly. Sign in with email or play as a guest. See [ONLINE.md](ONLINE.md) to switch it on.
+- **Levels and XP:** every match earns XP, online or offline. Level up from Rookie to Legend. Your profile tracks wins, perfect rounds, finishers, best combo and favourite fighter.
 - **Specials:** a super move once your meter is full. Holding special charges the meter faster, but you take more damage while charging.
-- **Modes:** VS CPU, VS Player 2, Tournament, 2P Tournament, Gauntlet, Training and Move List.
+- **Modes:** VS CPU, Online, VS Player 2, Tournament, 2P Tournament, Gauntlet, Training and Move List.
 - **Phones:** a handheld-style touch controller, menus you can tap, and in-game tips plus a How to Play screen.
 
 ## Play

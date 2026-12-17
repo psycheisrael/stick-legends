@@ -7,17 +7,20 @@
     "build": "node scripts/build-www.mjs",
     "sync": "npm run build && npx cap sync android",
     "icons": "npx capacitor-assets generate --android",
-    "open": "npx cap open android"
+    "open": "npx cap open android",
+    "build:fb": "node scripts/build-fb.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^9.0.2",
     "@capacitor/core": "^9.2.0",
     "@capacitor/haptics": "^9.0.0",
-    "@fontsource/press-start-2p": "^5.3.1"
+    "@fontsource/press-start-2p": "^5.3.1",
+    "firebase": "^13.5.1"
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^9.2.0"
+    "@capacitor/cli": "^9.2.0",
+    "esbuild": "^0.28.2"
   }
 }

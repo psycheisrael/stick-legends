@@ -6,7 +6,8 @@ The `android/` folder is a ready-made Android Studio project. It wraps `index.ht
 - plays full screen and keeps the screen awake,
 - uses the phone's back button to pause or go back (on the title screen it closes the app),
 - pauses the fight and the sound when you switch away,
-- vibrates on hits (Options → VIBRATION to turn it off).
+- vibrates on hits (Options → VIBRATION to turn it off),
+- plays online once you've set up Firebase (see [ONLINE.md](ONLINE.md)).
 
 ## What you need
 
@@ -37,7 +38,11 @@ In Android Studio, plug in your phone with USB debugging turned on (or start an 
 1. Create the app in the [Play Console](https://play.google.com/console). The app ID is `io.github.psycheisrael.sticklegends`.
 2. Fill in the store listing. You can use `assets/icon-only.png` (resize to 512 × 512) for the icon, and take screenshots from the game.
 3. Privacy policy URL: `https://psycheisrael.github.io/stick-legends/privacy.html`
-4. Data safety form: the app collects no data and shares no data.
+4. Data safety form. These answers assume online play is switched on (see ONLINE.md):
+   - Data is collected: **Email address** (only for email accounts), **User IDs**, **Name** (fighter name), and **App activity → Other actions** (game stats).
+   - Purpose: **Account management** and **App functionality**. Nothing is used for ads or analytics, and nothing is shared with third parties.
+   - Data is encrypted in transit: **Yes**. Users can request deletion: **Yes**. The app has a Delete account button.
+   - Account deletion web link: the privacy policy URL above (it explains how).
 5. Content rating questionnaire: cartoon violence between stick figures, including cartoon guns and explosives. No blood, no real people.
 6. New personal accounts must run a **closed test** with at least 12 testers for 14 days before you can release publicly. Upload the `.aab` to a closed testing track and invite testers by email.
 7. After the test, apply for production access and release.

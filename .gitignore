@@ -3,3 +3,5 @@ www/
 *.jks
 *.keystore
 keystore.properties
+*.log
+local.properties
