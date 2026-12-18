@@ -997,6 +997,8 @@ function fUpdate(f,o,m){
  if(pkE&&m.state==='fight'&&tryThrow(f,o,m))f.bufN=0;
  if(m.state==='fight'&&f.meter<100&&f.state!=='charge'&&f.state!=='special')addMeter(f,f.rage?.07:.045);
  const canAct=m.state==='fight';
+ // A special cut short by a hit, throw or KO never reaches end(), so clear what it left on screen.
+ if(f.state!=='special'&&(f.beam||f.chg||f.ghost||f.vis<1)){f.beam=null;f.chg=null;f.ghost=false;f.vis=1}
  switch(f.state){
   case 'idle':case 'walk':case 'crouch':case 'rec':
    if(f.state==='rec'){if(f.st<f.stun){f.vx*=.8;break}f.state='idle'}
@@ -1290,8 +1292,8 @@ function drawF(f,m){
  X.shadowBlur=0;X.globalAlpha=1;
  if(f.net>0)drawNet(f);
  if(f.chainTip){const hx=f.x+f.J.fh[0],hy=GY-f.y-f.J.my+f.J.fh[1],[tx2,ty]=f.chainTip;X.strokeStyle=f.chainCol||'#9aa3ad';X.lineWidth=2;X.setLineDash(f.chainCol?[]:[4,3]);X.beginPath();X.moveTo(hx,hy);X.lineTo(tx2,ty);X.stroke();X.setLineDash([]);X.fillStyle='#5a5a66';X.beginPath();X.arc(tx2,ty,5,0,7);X.fill()}
- if(f.chg){const g=X.createRadialGradient(f.chg.x,f.chg.y,1,f.chg.x,f.chg.y,f.chg.r*2+2);g.addColorStop(0,'#ffffff');g.addColorStop(.4,f.chg.c);g.addColorStop(1,'rgba(0,0,0,0)');X.fillStyle=g;X.beginPath();X.arc(f.chg.x,f.chg.y,f.chg.r*2+2,0,7);X.fill()}
- if(f.beam){const b=f.beam,w=b.w*(1+S(FR*.9)*.12);X.lineCap='round';X.globalAlpha=.35;X.strokeStyle=b.c;X.lineWidth=w*1.8;X.beginPath();X.moveTo(b.x1,b.y1);X.lineTo(b.x2,b.y2);X.stroke();X.globalAlpha=1;X.lineWidth=w;X.stroke();X.strokeStyle='#ffffff';X.lineWidth=w*.4;X.stroke();X.fillStyle='#fff';X.beginPath();X.arc(b.x2,b.y2,w*.7,0,7);X.fill()}
+ if(f.chg&&f.state==='special'){const g=X.createRadialGradient(f.chg.x,f.chg.y,1,f.chg.x,f.chg.y,f.chg.r*2+2);g.addColorStop(0,'#ffffff');g.addColorStop(.4,f.chg.c);g.addColorStop(1,'rgba(0,0,0,0)');X.fillStyle=g;X.beginPath();X.arc(f.chg.x,f.chg.y,f.chg.r*2+2,0,7);X.fill()}
+ if(f.beam&&f.state==='special'){const b=f.beam,w=b.w*(1+S(FR*.9)*.12);X.lineCap='round';X.globalAlpha=.35;X.strokeStyle=b.c;X.lineWidth=w*1.8;X.beginPath();X.moveTo(b.x1,b.y1);X.lineTo(b.x2,b.y2);X.stroke();X.globalAlpha=1;X.lineWidth=w;X.stroke();X.strokeStyle='#ffffff';X.lineWidth=w*.4;X.stroke();X.fillStyle='#fff';X.beginPath();X.arc(b.x2,b.y2,w*.7,0,7);X.fill()}
  if(f.marks&&f.state==='special'){const tg=m.f[1-f.side];for(let i=f.spHits;i<f.marks.length;i++){const mk=f.marks[i],x=tg.x+mk[0],y=GY-tg.y+mk[1],r=7+S(FR*.5)*1.5;X.strokeStyle='#ff2a2a';X.lineWidth=2;X.beginPath();X.arc(x,y,r,0,7);X.moveTo(x-r-4,y);X.lineTo(x+r+4,y);X.moveTo(x,y-r-4);X.lineTo(x,y+r+4);X.stroke()}}
  if(f.flashGun>0){f.flashGun--;const gx=f.x+f.dir*48*c.sz,gy=GY-f.y-68*c.sz;X.fillStyle='#ffe08a';X.beginPath();X.arc(gx,gy,8,0,7);X.fill();X.fillStyle='#2a2a2a';X.fillRect(gx-f.dir*14-4,gy-2,10,5)}}
 function drawBan(b){const t=b.t,k=Math.min(1,t/8),a=Math.min(1,(b.life-t)/10);X.save();X.globalAlpha=a;const s=b.txt.length>12?24:32;
@@ -1578,7 +1580,7 @@ async function onlineInit(){if(ONL.ready)return;
 const rr=p=>FB.ref(ONL.rt,p);
 const udoc=uid=>FB.doc(ONL.db,'users',uid);
 const lvlNow=()=>lvlOf(PROF.xp).L;
-const NETVER=2;// raise this whenever a change would make older copies of the game fall out of sync online
+const NETVER=3;// raise this whenever a change would make older copies of the game fall out of sync online
 const meInfo=()=>({uid:ONL.user.uid,name:PROF.name,lvl:lvlNow(),rating:Math.round(PROF.rating),v:NETVER});
 const verMsg=v=>(v||1)>NETVER?'They have a newer version of the game. Update yours to play them.':'They need to update their game before you can play them.';
 // Cloud profile. The first time a device signs in, its offline XP is added to the account.
