@@ -1471,7 +1471,7 @@ function Opts(){const rows=[['DIFFICULTY',()=>DIFF[OPT.diff],d=>OPT.diff=cl(OPT.
 
 // ---------- online: accounts, profiles, leaderboards, live matches, tournaments
 // Paste your Firebase web config here (Firebase console > Project settings > Your apps). See ONLINE.md.
-const FBCFG=null;
+const FBCFG={apiKey:"AIzaSyD-gMFrUXSgjWWf_TAAdZXubd4av-PkpLg",authDomain:"stick-legends-622af.firebaseapp.com",databaseURL:"https://stick-legends-622af-default-rtdb.firebaseio.com",projectId:"stick-legends-622af",storageBucket:"stick-legends-622af.firebasestorage.app",messagingSenderId:"189713862708",appId:"1:189713862708:web:77db5daaa1d3693ffc3a61"};
 const ONL={ready:false,user:null,cloud:null,emu:/[?&]emu=1/.test(location.search)};
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function loadFB(){if(window.FB)return Promise.resolve();return new Promise((ok,no)=>{const s=document.createElement('script');s.src='fb.js';s.onload=ok;s.onerror=()=>no(new Error('Could not load the online module. Check your internet connection.'));document.head.appendChild(s)})}
