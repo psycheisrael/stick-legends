@@ -1376,10 +1376,10 @@ function Select(o){const n=o.slots.length;const SS={t:0,cur:o.slots.map((s,i)=>(
    if(c.done){if(e.bk){c.done=false;SFX.back()}continue}
    if(e.l){c.i=(c.i+NC-1)%NC;SFX.sel()}if(e.r){c.i=(c.i+1)%NC;SFX.sel()}if(e.u){c.i=(c.i+NC-GC)%NC;SFX.sel()}if(e.d){c.i=(c.i+GC)%NC;SFX.sel()}
    if(e.alt){do{c.i=(R()*NC)|0}while(locked(CH[c.i]));SFX.sel()}
-   if(e.ok)this.conf(k);
+   if(e.ok){this.conf(k);if(o.seq)break}
    if(e.bk){if(o.seq&&k>0){this.cur[k-1].done=false;this.act=k-1;SFX.back()}else{SFX.back();if(o.back)o.back();else go(Menu);return}}}},
  draw(){X.fillStyle='#1a0a2e';X.fillRect(0,0,W,H);X.fillStyle='#22103a';for(let i=-20;i<40;i++){X.beginPath();X.moveTo(i*30+(FR*.3%30),0);X.lineTo(i*30+15+(FR*.3%30),0);X.lineTo(i*30-165+(FR*.3%30),H);X.lineTo(i*30-180+(FR*.3%30),H);X.fill()}
-  tx(o.title||'SELECT YOUR FIGHTER',W/2,10,o.title&&o.title.length>22?8:16,'#ffd23f');if(o.limit)tx(String(Math.max(0,Math.ceil((o.limit-this.t)/60))),W-14,10,16,this.t>o.limit-300&&FR%20<10?'#ff3d6e':'#ffffff','right');
+  tx(o.title||(o.seq&&this.act>0?'SELECT '+(o.slots[this.act].lab==='DUMMY'?'DUMMY':'OPPONENT'):'SELECT YOUR FIGHTER'),W/2,10,o.title&&o.title.length>22?8:16,o.seq&&this.act>0&&!o.title?'#7fd7ff':'#ffd23f');if(o.limit)tx(String(Math.max(0,Math.ceil((o.limit-this.t)/60))),W-14,10,16,this.t>o.limit-300&&FR%20<10?'#ff3d6e':'#ffffff','right');
   const show=(k,side)=>{const c=this.cur[k],x=side?W-90:90,act=c.done||!o.seq||k===this.act||k<this.act;if(!act&&!(o.seq&&k===1&&this.act===0))return;if(o.seq&&k>this.act)return;
    if(locked(CH[c.i])){const ch=CH[c.i],ix=side?W-170:170,al=side?'right':'left';X.save();X.translate(x,212);X.scale(1.25,1.25);const J=bones(PO.idle,side?-1:1,ch.sz);drawBody(ch,J,0,-J.my,{flash:1,oc:'#000'});X.restore();X.fillStyle='rgba(26,10,46,.75)';X.fillRect(x-50,60,100,155);tx('?',x,120,32,'#ffffff');tx(o.slots[k].lab,ix,42,8,side?'#7fd7ff':'#ff7a9a',al);tx('???',ix,56,16,'#a99abf',al);tx('SECRET FIGHTER',ix,78,8,'#e6dcff',al);para('TO UNLOCK: '+ch.secret,ix,100,8,'#ffd23f',26,al,14);return}
    const ch=resolve(CH[c.i]);
