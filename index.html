@@ -629,7 +629,72 @@ const STG=[
  b.strokeStyle='#ff6a00';b.lineWidth=2;for(const s of [150,168]){b.beginPath();b.moveTo(s,38);let x=s;for(let y=38;y<136;y+=10){x+=(r()-.5)*10;b.lineTo(x,y)}b.stroke()}
  for(let i=0;i<8;i++)CC(b,150+r()*30,20-i*3+r()*6,6+r()*6,'rgba(40,20,20,.7)');
  bands(b,['#ff8a00','#ff5a00','#d23a00'],130,140);
- bands(b,['#2a1414','#241010','#1e0c0c','#180808'],140,180);b.strokeStyle='#ff5a00';b.lineWidth=1;for(let i=0;i<9;i++){b.beginPath();let x=r()*320,y=142+r()*30;b.moveTo(x,y);for(let k=0;k<4;k++){x+=6+r()*8;y+=(r()-.5)*6;b.lineTo(x,y)}b.stroke()}}}
+ bands(b,['#2a1414','#241010','#1e0c0c','#180808'],140,180);b.strokeStyle='#ff5a00';b.lineWidth=1;for(let i=0;i<9;i++){b.beginPath();let x=r()*320,y=142+r()*30;b.moveTo(x,y);for(let k=0;k<4;k++){x+=6+r()*8;y+=(r()-.5)*6;b.lineTo(x,y)}b.stroke()}}},
+{n:'SAVANNA SUNSET',amb:'dust',s:14,d(b,r){bands(b,['#3a1640','#5e1c48','#8a2a4a','#b83e44','#de5a3c','#f2823a','#f9ad48','#fcd27a'],0,128);
+ for(let i=0;i<7;i++)RR(b,r()*300-10,24+r()*56,30+r()*60,2,'rgba(255,190,150,.28)');
+ CC(b,206,118,30,'rgba(255,230,140,.35)');CC(b,206,118,23,'#ffe07a');CC(b,206,118,19,'#fff0b0');
+ mtn(b,'#7a2c3a',126,12,21,.015);bands(b,['#9a4a2e','#8e4428','#823e24'],126,140);
+ b.fillStyle='#1c0c10';
+ const ac=(x,y,s)=>{RR(b,x-1,y-26*s,3*s+1,26*s,'#1c0c10');b.fillStyle='#1c0c10';b.beginPath();b.moveTo(x,y-18*s);b.lineTo(x-12*s,y-30*s);b.lineTo(x-9*s,y-31*s);b.lineTo(x+1,y-22*s);b.lineTo(x+10*s,y-32*s);b.lineTo(x+13*s,y-31*s);b.lineTo(x+2,y-17*s);b.fill();b.beginPath();b.ellipse(x,y-34*s,26*s,5*s,0,0,7);b.fill();b.beginPath();b.ellipse(x-8*s,y-37*s,14*s,4*s,0,0,7);b.fill()};
+ ac(54,138,1.3);ac(282,134,.95);ac(150,128,.45);
+ const gf=(x,y,s)=>{b.fillStyle='#1c0c10';b.beginPath();b.ellipse(x,y-20*s,10*s,5*s,-.15,0,7);b.fill();for(const dx of [-7,-4,5,8])RR(b,x+dx*s,y-18*s,1.6*s+1,18*s,'#1c0c10');b.fillStyle='#1c0c10';b.beginPath();b.moveTo(x+6*s,y-23*s);b.lineTo(x+14*s,y-46*s);b.lineTo(x+17*s,y-45*s);b.lineTo(x+10*s,y-20*s);b.fill();b.beginPath();b.ellipse(x+17*s,y-46*s,5*s,2.4*s,.35,0,7);b.fill();RR(b,x+14*s,y-51*s,1,4*s,'#1c0c10');RR(b,x+16*s,y-51*s,1,4*s,'#1c0c10')};
+ gf(98,134,1);gf(124,132,.7);
+ b.strokeStyle='#2a1020';b.lineWidth=1;for(let i=0;i<5;i++){const x=150+r()*90,y=40+r()*30;b.beginPath();b.moveTo(x-3,y-2);b.lineTo(x,y);b.lineTo(x+3,y-2);b.stroke()}
+ bands(b,['#b07a34','#a26e2e','#946228','#865622'],140,180);for(let i=0;i<220;i++){const x=r()*320,y=134+r()*10;RR(b,x,y,1,3+r()*5,r()<.5?'#6a4418':'#c8963e')}
+ for(let i=0;i<50;i++)RR(b,r()*320,146+r()*32,2,1,'#7a501e')}},
+{n:'HIGH NOON',amb:'dust',s:15,d(b,r){bands(b,['#2f7fd0','#4590da','#5ea3e2','#7cb8ea','#9ccbef','#c4dcea'],0,112);CC(b,272,22,13,'rgba(255,255,230,.4)');CC(b,272,22,9,'#fffbe0');
+ const mesa=(x0,x1,top,col)=>{b.fillStyle=col;b.beginPath();b.moveTo(x0,114);b.lineTo(x0+10,top+4);b.lineTo(x0+14,top);b.lineTo(x1-14,top);b.lineTo(x1-8,top+5);b.lineTo(x1,114);b.fill();for(let y=top+8;y<112;y+=7)RR(b,x0+12,y,x1-x0-22,1,shade(col,-.15))};
+ mesa(-10,90,62,'#c4663e');mesa(196,300,76,'#b05834');mesa(110,190,90,'#d07a4a');
+ bands(b,['#d8a46a','#cc985e'],112,140);
+ const bld=(x,w,h,col,sign)=>{const y=140-h;RR(b,x,y,w,h,col);for(let yy=y+4;yy<140;yy+=5)RR(b,x,yy,w,1,shade(col,-.18));RR(b,x-2,y,w+4,3,shade(col,-.35));
+  if(sign){RR(b,x+w/2-24,y+6,48,12,'#f0dcb0');RR(b,x+w/2-24,y+6,48,1,'#3a2414');b.fillStyle='#3a2414';b.font='bold 8px monospace';b.textAlign='center';b.textBaseline='middle';b.fillText(sign,x+w/2,y+12.5)}};
+ bld(14,92,76,'#8a5a34','SALOON');RR(b,12,102,96,3,'#4a2e18');for(const px of [16,58,100])RR(b,px,105,3,35,'#4a2e18');
+ for(const wx of [24,82])RR(b,wx,80,14,14,'#2a1a10'),RR(b,wx+1,81,12,12,'#f0b84a');RR(b,50,116,8,16,'#c08a50');RR(b,60,116,8,16,'#c08a50');RR(b,49,114,20,2,'#4a2e18');
+ bld(210,72,62,'#b8a48a','BANK');for(const px of [218,238,258,276])RR(b,px-2,98,4,42,'#d8ccb4');RR(b,238,112,16,28,'#3a2a1a');
+ RR(b,140,62,3,56,'#4a3020');RR(b,170,62,3,56,'#4a3020');RR(b,148,62,3,56,'#4a3020');b.strokeStyle='#4a3020';b.beginPath();b.moveTo(140,70);b.lineTo(173,108);b.moveTo(173,70);b.lineTo(140,108);b.stroke();RR(b,134,40,44,24,'#7a5030');for(let x=136;x<178;x+=5)RR(b,x,40,1,24,'#5a3a20');RR(b,132,38,48,3,'#3a2414');RR(b,132,52,48,2,'#3a2414');
+ const cac=(x,y)=>{RR(b,x,y-26,6,26,'#3f7a3a');RR(b,x-7,y-18,7,4,'#3f7a3a');RR(b,x-7,y-26,4,10,'#3f7a3a');RR(b,x+6,y-14,6,4,'#3f7a3a');RR(b,x+8,y-22,4,10,'#3f7a3a');RR(b,x+1,y-26,1,26,'#5a9a4a')};cac(300,140);cac(120,136);
+ bands(b,['#c8955a','#bd8a52','#b27f4a','#a77442'],140,180);RR(b,0,156,320,1,'#946436');RR(b,0,168,320,1,'#946436');
+ b.strokeStyle='#7a4e24';b.lineWidth=1;b.beginPath();b.arc(190,146,5,0,7);b.moveTo(186,143);b.lineTo(194,150);b.moveTo(186,150);b.lineTo(194,142);b.stroke()}},
+{n:'SAHARA NIGHT',amb:'sand',s:16,d(b,r){bands(b,['#04051a','#080a26','#0e1034','#161642','#201c4e','#2e2458','#40305e'],0,124);for(let i=0;i<110;i++)RR(b,r()*320,r()*100,1,1,r()<.2?'#ffffffee':'#ffffff88');
+ CC(b,64,36,17,'rgba(250,240,200,.15)');CC(b,64,36,13,'#f4ecd0');CC(b,59,32,2.5,'#dcd2b0');CC(b,68,41,3.5,'#dcd2b0');CC(b,66,29,1.5,'#dcd2b0');
+ const dy=(x,base,amp,fr,ph)=>base-amp*(.55+.45*S(x*fr+ph))*(.7+.3*S(x*fr*2.3+ph*1.7));
+ const dune=(col,base,amp,fr,ph)=>{b.fillStyle=col;b.beginPath();b.moveTo(0,140);for(let x=0;x<=320;x+=2)b.lineTo(x,dy(x,base,amp,fr,ph));b.lineTo(320,140);b.fill()};
+ dune('#2c2248',112,26,.018,1.2);dune('#4a3456',124,20,.026,2.6);
+ b.fillStyle='#120c1e';for(const [x,s] of [[188,1],[206,1],[226,.9],[244,.8]]){const y=dy(x,124,20,.026,2.6);b.beginPath();b.ellipse(x,y-8*s,7*s,3.5*s,0,0,7);b.fill();CC(b,x-1,y-11*s,2.8*s,'#120c1e');b.fillStyle='#120c1e';b.beginPath();b.moveTo(x+5*s,y-9*s);b.lineTo(x+10*s,y-15*s);b.lineTo(x+12*s,y-14*s);b.lineTo(x+7*s,y-7*s);b.fill();b.beginPath();b.ellipse(x+12*s,y-15*s,2.6*s,1.4*s,0,0,7);b.fill();for(const dx of [-5,-2,3,5])RR(b,x+dx*s,y-6*s,1,6*s,'#120c1e');if(x===188){CC(b,x-1,y-15*s,1.8,'#120c1e');RR(b,x-2,y-14*s,2,4,'#120c1e')}}
+ dune('#6a4a52',134,10,.03,4.1);
+ b.fillStyle='#3a2232';b.beginPath();b.moveTo(18,140);b.lineTo(48,108);b.lineTo(80,140);b.fill();b.fillStyle='#5a2e2e';b.beginPath();b.moveTo(26,140);b.lineTo(48,112);b.lineTo(48,140);b.fill();b.fillStyle='#ffb050';b.beginPath();b.moveTo(42,140);b.lineTo(48,122);b.lineTo(54,140);b.fill();
+ CC(b,96,138,14,'rgba(255,140,40,.18)');CC(b,96,138,7,'rgba(255,170,60,.35)');RR(b,92,136,9,3,'#3a1a10');CC(b,96,134,2.5,'#ffcf5a');CC(b,96,131,1.5,'#ff8a2a');
+ bands(b,['#a07c62','#94705a','#886452','#7c584a'],140,180);for(let y=146;y<180;y+=6)for(let x=(y%12)*3;x<320;x+=26)RR(b,x,y,14,1,'#b08c70')}},
+{n:'JUNGLE TEMPLE',amb:'fly',s:17,d(b,r){bands(b,['#0a1a18','#0e2420','#122e26','#18382c','#1e4232','#264c38'],0,140);
+ for(let i=0;i<8;i++)RR(b,r()*320,20+r()*50,40+r()*40,3,'rgba(160,220,190,.07)');
+ for(let k=0;k<6;k++){const w=164-k*24,y=136-k*15;RR(b,160-w/2,y-15,w,15,k%2?'#5e604a':'#686a52');RR(b,160-w/2,y-15,w,2,'#80826a');for(let x=160-w/2+6;x<160+w/2-6;x+=10)RR(b,x,y-12,6,1,'#4e503c')}
+ RR(b,146,46,28,90,'#56584a');for(let y=48;y<136;y+=4)RR(b,146,y,28,1,'#44463a');RR(b,138,20,44,26,'#5e604a');RR(b,136,18,48,4,'#7a7c64');RR(b,153,28,14,18,'#141810');RR(b,150,25,20,3,'#7a7c64');
+ for(let i=0;i<26;i++)RR(b,90+r()*140,40+r()*96,3+r()*8,2,'#3e6a34');
+ const tree=(x,sz,c1,c2)=>{RR(b,x-3,40,6,100,'#2a2018');for(let i=0;i<9;i++)CC(b,x+(r()-.5)*sz*1.6,30+r()*40,sz*.5+r()*sz*.4,i%2?c1:c2)};
+ tree(20,40,'#0e2c16','#14381c');tree(70,26,'#123418','#1a4220');tree(300,40,'#0e2c16','#14381c');tree(252,26,'#123418','#1a4220');RR(b,0,0,320,24,'#0c2412');for(let x=0;x<320;x+=12)CC(b,x+6,22,8,'#0e2a14');
+ b.strokeStyle='#2c5a2a';b.lineWidth=1.5;for(let i=0;i<9;i++){const x=r()*320,l=30+r()*70;b.beginPath();b.moveTo(x,20);b.quadraticCurveTo(x+6,20+l/2,x-2,20+l);b.stroke();for(let y=30;y<20+l;y+=9)RR(b,x+(y%18?2:-4),y,4,2,'#3e7a34')}
+ RR(b,0,116,320,24,'rgba(190,240,210,.08)');
+ bands(b,['#5c5a48','#545240','#4c4a3a','#444234'],140,180);for(let y=148;y<180;y+=10)RR(b,0,y,320,1,'#34322a');for(let y=140,o=0;y<180;y+=10,o^=1)for(let x=o*14;x<320;x+=28)RR(b,x,y,1,10,'#34322a');for(let i=0;i<30;i++)RR(b,r()*320,140+r()*38,4+r()*6,2,'#3e5a30')}},
+{n:'GREAT WALL',amb:'leaf',s:18,d(b,r){bands(b,['#3e4a7a','#5a5a8a','#8a6a8e','#c08088','#e89c80','#f6c088','#fadca0'],0,120);CC(b,246,96,20,'rgba(255,240,200,.35)');CC(b,246,96,14,'#fff2c8');
+ for(let i=0;i<6;i++){b.fillStyle='rgba(255,230,220,.25)';b.beginPath();b.ellipse(r()*320,40+r()*50,20+r()*24,3,0,0,7);b.fill()}
+ mtn(b,'#7a6a90',96,44,31,.02,140);mtn(b,'#5a5476',108,40,32,.028,140);
+ const wy=x=>Math.round(110-26*fbm(x*.028+3,32)-6);
+ for(let x=0;x<320;x+=2){const y=wy(x);RR(b,x,y-6,2,10,'#9a8670');RR(b,x,y-6,2,1,'#b8a488');if(x%8<4)RR(b,x,y-9,2,3,'#9a8670')}
+ for(const tx0 of [44,150,262]){const y=wy(tx0);RR(b,tx0-7,y-22,14,18,'#8a7660');RR(b,tx0-4,y-16,3,5,'#2a2020');RR(b,tx0+1,y-16,3,5,'#2a2020');b.fillStyle='#4a2a2a';b.beginPath();b.moveTo(tx0-11,y-21);b.lineTo(tx0,y-30);b.lineTo(tx0+11,y-21);b.fill()}
+ mtn(b,'#3c3a52',126,22,33,.035,140);RR(b,0,118,320,10,'rgba(255,230,210,.12)');
+ RR(b,0,120,320,20,'#8e7c66');for(let x=0;x<320;x+=16)RR(b,x,114,10,6,'#8e7c66');for(let y=124;y<140;y+=5)for(let x=((y/5|0)%2)*8;x<320;x+=16)RR(b,x,y,1,5,'#6e5e4a');for(let y=124;y<140;y+=5)RR(b,0,y,320,1,'#6e5e4a');RR(b,0,120,320,2,'#a8957c');
+ for(const lx of [36,284]){RR(b,lx,84,2,36,'#3a2020');RR(b,lx-8,84,18,2,'#3a2020');CC(b,lx-6,96,6,'#d02a2a');RR(b,lx-10,95,8,2,'#8a1a1a');RR(b,lx-8,89,4,2,'#ffd23f');RR(b,lx-7,102,2,4,'#ffd23f')}
+ bands(b,['#a4927a','#988670','#8c7a64','#806e58'],140,180);for(let y=148;y<180;y+=9)RR(b,0,y,320,1,'#6a5a48');for(let y=140,o=0;y<180;y+=9,o^=1)for(let x=o*12;x<320;x+=24)RR(b,x,y,1,9,'#6a5a48')}},
+{n:'CYBER LAB',amb:'spark',s:19,d(b,r){RR(b,0,0,320,140,'#0a0f1c');for(let x=0;x<320;x+=32)RR(b,x,0,1,140,'#18243a');for(let y=12;y<140;y+=26)RR(b,0,y,320,1,'#18243a');RR(b,0,0,320,10,'#060a12');for(let x=6;x<320;x+=40)RR(b,x,2,24,4,'#2a6a8a');
+ b.strokeStyle='#121a2a';b.lineWidth=3;for(let i=0;i<4;i++){const x=r()*320;b.beginPath();b.moveTo(x,10);b.quadraticCurveTo(x+30,60,x+60,10);b.stroke()}
+ const tube=(x,fig)=>{RR(b,x-16,30,32,98,'rgba(70,210,255,.16)');for(let y=34;y<126;y+=3)RR(b,x-14,y,28,1,'rgba(90,230,255,'+(.04+.04*S(y*.3))+')');RR(b,x-16,30,2,98,'#5ac8e8');RR(b,x+14,30,2,98,'#5ac8e8');RR(b,x-9,32,2,94,'rgba(255,255,255,.18)');RR(b,x-19,22,38,9,'#2a3448');RR(b,x-19,22,38,2,'#4a5a74');RR(b,x-19,126,38,14,'#2a3448');RR(b,x-12,131,24,3,'#3affb0');
+  for(let i=0;i<7;i++)CC(b,x-10+r()*20,40+r()*80,1+r()*1.5,'rgba(200,250,255,.5)');
+  if(fig){b.strokeStyle='rgba(10,40,60,.85)';b.lineWidth=2.5;b.beginPath();b.arc(x,52,5,0,7);b.moveTo(x,57);b.lineTo(x,86);b.moveTo(x,64);b.lineTo(x-8,78);b.moveTo(x,64);b.lineTo(x+8,78);b.moveTo(x,86);b.lineTo(x-5,108);b.moveTo(x,86);b.lineTo(x+5,108);b.stroke()}};
+ tube(36,1);tube(284,1);tube(160,0);
+ const scr=(x,y,w,h,k)=>{RR(b,x-2,y-2,w+4,h+4,'#2a3448');RR(b,x,y,w,h,'#06202a');if(k){b.strokeStyle='#3affb0';b.lineWidth=1;b.beginPath();for(let i=0;i<=w;i+=3){const v=y+h/2+S(i*.35)*h*.3*(.5+r()*.5);i?b.lineTo(x+i,v):b.moveTo(x+i,v)}b.stroke()}else for(let yy=y+3;yy<y+h-2;yy+=4)RR(b,x+3,yy,(w-6)*(.3+r()*.7),2,yy%8?'#5ac8e8':'#ff3d6e')};
+ scr(76,40,50,30,1);scr(194,40,50,30,0);scr(86,80,30,18,0);scr(206,80,30,18,1);
+ for(let x=0;x<320;x+=12){b.fillStyle='#f2c230';b.beginPath();b.moveTo(x,140);b.lineTo(x+6,134);b.lineTo(x+12,134);b.lineTo(x+6,140);b.fill();b.fillStyle='#111';b.beginPath();b.moveTo(x+6,140);b.lineTo(x+12,134);b.lineTo(x+18,134);b.lineTo(x+12,140);b.fill()}
+ bands(b,['#18202e','#141c28','#111824','#0e141e'],140,180);b.fillStyle='#1e3a5a';for(let x=-240;x<=560;x+=24){b.beginPath();b.moveTo(160+(x-160)*.5,140);b.lineTo(161+(x-160)*.5,140);b.lineTo(x+1,180);b.lineTo(x,180);b.fill()}for(const y of [148,158,170])RR(b,0,y,320,1,'#1e3a5a')}}
 ];
 STG.forEach((s,i)=>{SONGS['stage'+i]={bpm:132+(i%4)*6,root:43+(i*3)%9,prog:PROGS[i%PROGS.length],seed:s.s*31+i}});
 function getBG(i){const s=STG[i];if(!s.cv){const c=document.createElement('canvas');c.width=320;c.height=180;const b=c.getContext('2d');s.d(b,rng(s.s*101+7));s.cv=c}return s.cv}
@@ -1093,12 +1158,15 @@ function projDraw(p){const x=p.x,y=GY-p.y,t=p.t;X.save();
 function drawNet(f){const J=f.J,cx=f.x+J.sh[0]/2,cy=GY-f.y-J.my+J.sh[1]/2;X.strokeStyle='#d9c79a';X.lineWidth=1.3;X.beginPath();for(let i=-30;i<=30;i+=6){X.moveTo(cx+i,cy-36);X.lineTo(cx+i*.6,cy+40);X.moveTo(cx-28,cy+i);X.lineTo(cx+28,cy+i)}X.stroke()}
 
 // ---------- ambient
-function ambInit(m){m.amb=[];const k=m.stage.amb;if(k==='none')return;const n=k==='rain'?70:k==='dust'?20:34;for(let i=0;i<n;i++)m.amb.push({x:R()*W,y:R()*H,v:.5+R()})}
+function ambInit(m){m.amb=[];const k=m.stage.amb;if(k==='none')return;const n=k==='rain'?70:k==='dust'?20:34;for(let i=0;i<n;i++)m.amb.push({x:R()*W,y:k==='fly'?40+R()*(GY-60):R()*H,v:.5+R()})}
 function ambDraw(m){const k=m.stage.amb;for(const a of m.amb){
  if(k==='rain'){a.y+=9*a.v;a.x-=2;if(a.y>GY){a.y=-10;a.x=R()*W+40}X.strokeStyle='rgba(160,200,255,.45)';X.lineWidth=1;X.beginPath();X.moveTo(a.x,a.y);X.lineTo(a.x-2,a.y+9);X.stroke()}
  else if(k==='snow'){a.y+=.7*a.v;a.x+=S((FR+a.v*100)*.02)*.5;if(a.y>GY+10){a.y=-5;a.x=R()*W}X.fillStyle='rgba(255,255,255,.85)';X.fillRect(a.x,a.y,2+a.v,2+a.v)}
  else if(k==='petal'||k==='leaf'){a.y+=.6*a.v;a.x+=S((FR+a.v*90)*.03)*.9-.3;if(a.y>GY+10||a.x<-10){a.y=-5;a.x=R()*W+20}X.fillStyle=k==='petal'?'#ffb3d1':'#7fbf5a';X.fillRect(a.x,a.y,4,2)}
  else if(k==='ember'){a.y-=.8*a.v;a.x+=S((FR+a.v*90)*.05)*.4;if(a.y<0){a.y=GY;a.x=R()*W}X.fillStyle=a.v>1?'#ffcc33':'#ff5a00';X.fillRect(a.x,a.y,2,2)}
+ else if(k==='sand'){a.x+=2.4*a.v+1;a.y+=S((FR+a.v*120)*.03)*.25;if(a.x>W+10){a.x=-10;a.y=GY-R()*120}X.fillStyle='rgba(230,190,140,.3)';X.fillRect(a.x,a.y,5+a.v*3,1)}
+ else if(k==='fly'){a.x+=S((FR+a.v*400)*.013)*.5;a.y+=S((FR+a.v*700)*.017)*.35;if(a.x<0)a.x=W;if(a.x>W)a.x=0;const g=.5+.5*S(FR*.08+a.v*40);X.fillStyle='rgba(210,255,110,'+(.15+.6*g)+')';X.fillRect(a.x,a.y,2,2)}
+ else if(k==='spark'){a.y-=.25*a.v;if(a.y<10){a.y=GY;a.x=R()*W}const g=S(FR*.15+a.v*60);if(g>.2){X.fillStyle=a.v>1?'#5af0ff':'#3affb0';X.fillRect(a.x,a.y,2,2)}}
  else if(k==='dust'){a.x+=.2*a.v;a.y+=S((FR+a.v*200)*.01)*.1;if(a.x>W)a.x=0;X.fillStyle='rgba(255,240,200,.25)';X.fillRect(a.x,a.y,2,2)}}}
 
 // ---------- match
@@ -1263,6 +1331,28 @@ const titleOf=L=>TITLES.find(t=>L>=t[0])[1];
 const TIERS=[[1700,'LEGEND','#ff3d6e'],[1550,'DIAMOND','#7fd7ff'],[1400,'PLATINUM','#9ef0d0'],[1250,'GOLD','#ffd23f'],[1100,'SILVER','#c9d1d9'],[0,'BRONZE','#d08a4a']];
 const tierOf=r=>TIERS.find(t=>r>=t[0]);
 function addXP(n,why){const a=lvlOf(PROF.xp);PROF.xp+=Math.max(0,Math.round(n));const b=lvlOf(PROF.xp);saveProf();return{gain:Math.round(n),from:a,to:b,why,up:b.L>a.L}}
+// ---------- daily challenges: three a day, same for everyone, picked from the date
+const DAILY=[
+ {n:'WIN 3 MATCHES',g:3,f:(m,me,o,w)=>w?1:0},
+ {n:'LAND 3 FINISHERS',g:3,f:(m,me)=>me.finN||0},
+ {n:'WIN 5 ROUNDS',g:5,f:(m,me)=>me.wins||0},
+ {n:'LAND A 5-HIT COMBO',g:1,f:(m,me)=>(me.bestC||0)>=5?1:0},
+ {n:'BEAT THE CPU ON HARD OR EXPERT',g:1,f:(m,me,o,w)=>w&&o.ai&&!o.ai.dummy&&(o.ai.lvl!=null?o.ai.lvl:OPT.diff)>=2?1:0},
+ {n:'PLAY 2 ONLINE MATCHES',g:2,f:m=>m.cfg.net?1:0},
+ {n:'WIN WITHOUT LOSING A ROUND',g:1,f:(m,me,o,w)=>w&&!o.wins?1:0},
+ {n:'WIN A MATCH AS @C',g:1,f:(m,me,o,w,d)=>w&&(me.c.base||me.c.n)===d.c?1:0},
+ {n:'WIN A MATCH AT @S',g:1,f:(m,me,o,w,d)=>w&&m.stage===STG[d.s]?1:0}];
+const DAILY_XP=120,DAILY_ALL=200;
+const dayKey=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
+function dailyNow(){const k=dayKey();let D=store.get('daily',null);if(D&&D.k===k&&D.l&&D.l.length===3)return D;
+ let sd=0;for(const ch of k)sd=(sd*31+ch.charCodeAt(0))>>>0;const g=rng(sd),ids=[];while(ids.length<3){const i=(g()*DAILY.length)|0;if(!ids.includes(i))ids.push(i)}
+ const P=pool();D={k,bonus:0,l:ids.map(i=>({i,p:0,c:P[(g()*P.length)|0].n,s:(g()*STG.length)|0}))};store.set('daily',D);return D}
+const dailyName=d=>DAILY[d.i].n.replace('@C',d.c).replace('@S',STG[d.s]?STG[d.s].n:'');
+function dailyMatch(m,me,o,won){const D=dailyNow();let xp=0;const done=[];
+ for(const d of D.l){const q=DAILY[d.i];if(d.p>=q.g)continue;d.p=Math.min(q.g,d.p+(q.f(m,me,o,won,d)|0));if(d.p>=q.g){xp+=DAILY_XP;done.push(dailyName(d))}}
+ if(!D.bonus&&D.l.every(d=>d.p>=DAILY[d.i].g)){D.bonus=1;xp+=DAILY_ALL;done.push('ALL THREE')}
+ store.set('daily',D);return{xp,done}}
+const dailyCount=()=>{const D=dailyNow();return D.l.filter(d=>d.p>=DAILY[d.i].g).length};
 function awardMatch(m){const c=m.cfg;if(c.demo||c.training)return null;
  const me=c.net?m.f[c.net.side]:m.f.find(f=>!f.ai);if(!me)return null;const o=m.f[1-me.side],won=m.winner===me.side;
  let x=won?100:30;const why=[won?'WIN +'+x:'MATCH +'+x];
@@ -1274,13 +1364,14 @@ function awardMatch(m){const c=m.cfg;if(c.demo||c.training)return null;
  const fn=me.finN||0;if(fn){x+=fn*10;why.push('FINISHERS +'+fn*10);PROF.fins+=fn}
  PROF.matches++;if(won)PROF.wins++;else PROF.losses++;if(c.net){if(won)PROF.ow++;else PROF.ol++}
  PROF.bestC=Math.max(PROF.bestC,me.bestC||0);const cn=me.c.base||me.c.n;PROF.chars[cn]=(PROF.chars[cn]||0)+1;
- const r=addXP(x,why);if(c.net&&c.net.onXP)c.net.onXP(r,won);return r}
+ const dl=dailyMatch(m,me,o,won);if(dl.xp){x+=dl.xp;why.splice(1,0,'DAILY +'+dl.xp)}
+ const r=addXP(x,why);r.daily=dl.done;if(c.net&&c.net.onXP)c.net.onXP(r,won);return r}
 function xpBar(x,y,w,h,p,col='#7fd7ff'){X.fillStyle='#000';X.fillRect(x-1,y-1,w+2,h+2);X.fillStyle='#1d0f33';X.fillRect(x,y,w,h);X.fillStyle=col;X.fillRect(x,y,w*cl(p,0,1),h);X.fillStyle='rgba(255,255,255,.3)';X.fillRect(x,y,w*cl(p,0,1),2)}
 function xpBox(r,x,y,w,t){const k=cl((t-20)/60,0,1),sz=BIG?10:8;panel(x,y,w,64);
  tx('+'+Math.round(r.gain*k)+' XP',x+10,y+8,sz,'#7fd7ff','left');tx(r.why.slice(0,2).join('  '),x+w-8,y+8,6,'#a99abf','right');
  const up=r.up&&k>=1,lv=up?r.to:(k<1?r.from:r.to);let p=lv.cur/lv.need;if(!r.up&&k<1)p=(r.from.cur+(r.to.cur-r.from.cur)*k)/r.from.need;else if(r.up&&k<1)p=Math.min(1,(r.from.cur+r.gain*k)/r.from.need);
  tx('LV '+lv.L+'  '+titleOf(lv.L),x+10,y+26,sz,'#ffd23f','left');xpBar(x+10,y+44,w-20,8,p);
- if(up&&FR%30<20)tx('LEVEL UP!',x+w-10,y+26,sz,'#5ee07a','right')}
+ if(up&&FR%30<20)tx('LEVEL UP!',x+w-10,y+26,sz,'#5ee07a','right');else if(!up&&r.daily&&r.daily.length&&k>=1&&FR%40<30)tx('DAILY DONE!',x+w-10,y+26,sz,'#5ee07a','right')}
 function endDraw(m){const w=m.f[m.winner];if(!w)return;X.fillStyle='rgba(10,4,20,.72)';X.fillRect(0,0,W,H);
  const k=Math.min(1,m.t/20);X.save();X.translate(150,320);X.scale(1.3,1.3);const J=bones(M(PO.win,{fa1:160+S(FR*.15)*10}),1,w.c.sz);drawBody(w.c,J,0,-J.my,{});X.restore();
  tx(w.c.n+' WINS!',400,90-20*(1-k),24,w.c.c);wrapQ('"'+w.c.q+'"',400,130);
@@ -1346,7 +1437,7 @@ const Menu={i:0,init(){if(!DEMO)newDemo();playSong('title')},update(){DEMO.updat
   else if(y>=284&&y<316){OPT.diff=cl(OPT.diff+(x<320?-1:1),0,3);saveOpt();SFX.sel()}return true},
  draw(){DEMO.draw(true);dim(.6);logo(42,.5);panel(160,62,320,250);
   MODES.forEach((md,i)=>{const y=70+i*20,on=i===this.i;if(on){X.fillStyle='rgba(255,61,110,.3)';X.fillRect(166,y-3,308,20)}tx((on?'> ':'')+md[0],320,y,16,on?'#ffffff':md[1]==='online'?'#7fd7ff':'#a99abf')});
-  {const l=lvlOf(PROF.xp);tx((PROF.name||'PLAYER').toUpperCase(),632,8,8,'#ffffff','right');tx('LV '+l.L+' '+titleOf(l.L),632,20,8,'#ffd23f','right');xpBar(532,32,100,5,l.cur/l.need)}
+  {const l=lvlOf(PROF.xp);tx((PROF.name||'PLAYER').toUpperCase(),632,8,8,'#ffffff','right');tx('LV '+l.L+' '+titleOf(l.L),632,20,8,'#ffd23f','right');xpBar(532,32,100,5,l.cur/l.need);const dc=dailyCount();tx('DAILY '+dc+'/3',632,42,8,dc===3?'#5ee07a':'#7fd7ff','right')}
   tx('DIFFICULTY  < '+DIFF[OPT.diff]+' >',320,292,12,DCOL[OPT.diff]);
   para(MODES[this.i][2].toUpperCase(),320,318,BIG?12:8,'#e6dcff',BIG?46:74);if(!BIG)tx(isTouch()?'TAP A MODE   TAP < > FOR DIFFICULTY':'UP/DOWN CHOOSE   LEFT/RIGHT DIFFICULTY   '+KL('ok')+' SELECT',320,342,8,'#8a7aa8');backChip()}};
 function startMode(md){
@@ -1399,7 +1490,7 @@ function Select(o){const n=o.slots.length;const SS={t:0,cur:o.slots.map((s,i)=>(
 function StageSel(next){return{i:-1,init(){playSong('sel')},tap(x,y){if(onBack(x,y)){SFX.back();go(Menu)}else if(x<128){this.i=this.i<=-1?STG.length-1:this.i-1;SFX.sel()}else if(x>512){this.i=this.i>=STG.length-1?-1:this.i+1;SFX.sel()}else{SFX.ok();next(this.i)}return true},update(){const e=MI(2);if(e.l){this.i=this.i<=-1?STG.length-1:this.i-1;SFX.sel()}if(e.r){this.i=this.i>=STG.length-1?-1:this.i+1;SFX.sel()}if(e.ok){SFX.ok();next(this.i)}if(e.bk){SFX.back();go(Menu)}},
  draw(){X.fillStyle='#1a0a2e';X.fillRect(0,0,W,H);tx('CHOOSE STAGE',W/2,16,16,'#ffd23f');const idx=this.i<0?(FR/40|0)%STG.length:this.i;X.imageSmoothingEnabled=false;X.fillStyle='#000';X.fillRect(124,52,392,222);X.drawImage(getBG(idx),128,56,384,216);
   if(this.i<0){X.fillStyle='rgba(0,0,0,.5)';X.fillRect(128,56,384,216);tx('?',W/2,140,32,'#ffffff')}
-  tx('<  '+(this.i<0?'RANDOM':STG[this.i].n)+'  >',W/2,290,16,'#ffffff');if(isTouch()){tx('<',62,150,32,'#ffd23f');tx('>',578,150,32,'#ffd23f')}tx(isTouch()?'TAP THE ARROWS TO CHANGE, TAP THE PICTURE TO FIGHT':'LEFT/RIGHT CHANGE   '+KL('ok')+' FIGHT',W/2,330,8,'#e6dcff');backChip()}}}
+  tx('<  '+(this.i<0?'RANDOM':STG[this.i].n)+'  >',W/2,290,16,'#ffffff');if(this.i>=0)tx((this.i+1)+' / '+STG.length,W/2,40,8,'#a99abf');if(isTouch()){tx('<',62,150,32,'#ffd23f');tx('>',578,150,32,'#ffd23f')}tx(isTouch()?'TAP THE ARROWS TO CHANGE, TAP THE PICTURE TO FIGHT':'LEFT/RIGHT CHANGE   '+KL('ok')+' FIGHT',W/2,330,8,'#e6dcff');backChip()}}}
 function VS(cs,stage,next,label){return{t:0,init(){SFX.boom()},update(){this.t++;if(this.t>150||(this.t>20&&MI(2).ok))next()},
  draw(){const t=this.t;X.fillStyle='#120420';X.fillRect(0,0,W,H);X.fillStyle=rgba(cs[0].c,.35);X.beginPath();X.moveTo(0,0);X.lineTo(360,0);X.lineTo(280,H);X.lineTo(0,H);X.fill();X.fillStyle=rgba(cs[1].c===cs[0].c?altChar(cs[1]).c:cs[1].c,.35);X.beginPath();X.moveTo(W,0);X.lineTo(360,0);X.lineTo(280,H);X.lineTo(W,H);X.fill();
   const k=Math.min(1,t/18);[0,1].forEach(i=>{const c=i&&cs[1]===cs[0]?altChar(cs[1]):cs[i];X.save();X.translate(i?W-150+200*(1-k):150-200*(1-k),300);X.scale(2,2);const J=bones(M(PO.taunt,{t:S(FR*.1)*3}),i?-1:1,c.sz);drawBody(c,J,0,-J.my,{});X.restore();tx(c.n,i?W-150:150,316,16,c.c);tx(c.st,i?W-150:150,338,8,'#ffffff')});
@@ -1487,7 +1578,9 @@ async function onlineInit(){if(ONL.ready)return;
 const rr=p=>FB.ref(ONL.rt,p);
 const udoc=uid=>FB.doc(ONL.db,'users',uid);
 const lvlNow=()=>lvlOf(PROF.xp).L;
-const meInfo=()=>({uid:ONL.user.uid,name:PROF.name,lvl:lvlNow(),rating:Math.round(PROF.rating)});
+const NETVER=2;// raise this whenever a change would make older copies of the game fall out of sync online
+const meInfo=()=>({uid:ONL.user.uid,name:PROF.name,lvl:lvlNow(),rating:Math.round(PROF.rating),v:NETVER});
+const verMsg=v=>(v||1)>NETVER?'They have a newer version of the game. Update yours to play them.':'They need to update their game before you can play them.';
 // Cloud profile. The first time a device signs in, its offline XP is added to the account.
 const CLOUDF=['xp','rating','rw','rl','ow','ol','wins','losses','matches','tourW','otw','perfects','fins','bestC'];
 async function loadCloud(){const u=ONL.user,F=FB;const d=await F.getDoc(udoc(u.uid));if(!d.exists()){ONL.cloud=null;return}
@@ -1523,11 +1616,14 @@ function ovErr(t,msg,back){ovShow(t,'<p class="err">'+esc(msg)+'</p><button clas
 const toMenu=()=>{ovClose();go(Menu)};
 const row=(a,b)=>'<div class="stat"><span>'+a+'</span><span>'+b+'</span></div>';
 
+function dailyHTML(){const D=dailyNow(),now=new Date(),mid=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1),hrs=Math.ceil((mid-now)/3600000);
+ return '<p class="gold" style="margin-top:12px">DAILY CHALLENGES</p>'+D.l.map(d=>{const g=DAILY[d.i].g,ok=d.p>=g;return row((ok?'&#10003; ':'')+esc(dailyName(d)),ok?'<span style="color:#5ee07a">DONE</span>':d.p+' / '+g)}).join('')
+  +'<p class="small">'+DAILY_XP+' XP each, plus '+DAILY_ALL+' XP for finishing all three. New challenges in '+hrs+'h.</p>'}
 function openProfile(){const l=lvlOf(PROF.xp),t=tierOf(PROF.rating||1000),fav=Object.entries(PROF.chars).sort((a,b)=>b[1]-a[1])[0];
  const acct=ONL.user?(ONL.user.isAnonymous?'GUEST ACCOUNT':esc(ONL.user.email||'SIGNED IN')):'NOT SIGNED IN';
  ovShow('PROFILE','<p class="ctr big">'+esc(PROF.name||'PLAYER')+'</p><p class="ctr gold">LV '+l.L+' '+titleOf(l.L)+'</p><div class="bar"><i style="width:'+Math.round(100*l.cur/l.need)+'%"></i></div><p class="ctr small">'+l.cur+' / '+l.need+' XP TO LV '+Math.min(99,l.L+1)+'</p>'
   +row('TOTAL XP',PROF.xp)+row('MATCHES',PROF.matches)+row('WINS / LOSSES',PROF.wins+' / '+PROF.losses)+row('RANK','<span style="color:'+t[2]+'">'+t[1]+'</span> '+Math.round(PROF.rating||1000))+row('RANKED W / L',(PROF.rw||0)+' / '+(PROF.rl||0))
-  +row('TOURNAMENTS WON',PROF.tourW+' + '+(PROF.otw||0)+' ONLINE')+row('GAUNTLETS CLEARED',PROF.gauntW)+row('PERFECT ROUNDS',PROF.perfects)+row('FINISHERS LANDED',PROF.fins)+row('BEST COMBO',PROF.bestC+' HITS')+row('FAVOURITE',fav?fav[0]:'-')
+  +row('TOURNAMENTS WON',PROF.tourW+' + '+(PROF.otw||0)+' ONLINE')+row('GAUNTLETS CLEARED',PROF.gauntW)+row('PERFECT ROUNDS',PROF.perfects)+row('FINISHERS LANDED',PROF.fins)+row('BEST COMBO',PROF.bestC+' HITS')+row('FAVOURITE',fav?fav[0]:'-')+dailyHTML()
   +'<p class="ctr small">'+acct+'</p><button class="pri" data-a="acc">ACCOUNT</button><button data-a="b">BACK</button>',{acc:()=>withOnline(openAccount,openProfile),b:toMenu},toMenu)}
 
 async function withOnline(fn,back=toMenu){ovBusy('CONNECTING');try{await onlineInit();fn()}catch(e){if(e.message==='NOCFG')ovShow('ONLINE','<p>Online play is not switched on in this copy of the game yet.</p><p class="small">The game owner needs to connect a free Firebase project. See ONLINE.md in the game files.</p><button class="pri" data-a="b">OK</button>',{b:back},back);else ovErr('ONLINE',e.message,back)}}
@@ -1585,7 +1681,7 @@ function findRanked(){const F=FB,uid=ONL.user.uid,me=meInfo(),t0=Date.now();let 
   unsub=F.onValue(rr('queue/'+uid+'/m'),async s=>{const mid=s.val();if(!alive||!mid||mid==='busy')return;alive=false;clearInterval(tick);clearTimeout(timer);unsub();MM=null;F.remove(qr).catch(()=>{});F.onDisconnect(qr).cancel();netJoin(mid,0)});
   const scan=async()=>{if(!alive)return;try{const win=200+25*((Date.now()-t0)/1000);
    const all=(await F.get(F.rtQuery(rr('queue'),F.orderByChild('ts'),F.limitToLast(50)))).val()||{};
-   const mine=all[uid];const cands=Object.entries(all).filter(([k,v])=>k!==uid&&v&&!v.m&&Math.abs((v.rating||1000)-me.rating)<=win&&mine&&(v.ts<mine.ts||(v.ts===mine.ts&&k<uid))).sort((a,b)=>Math.abs(a[1].rating-me.rating)-Math.abs(b[1].rating-me.rating));
+   const mine=all[uid];const cands=Object.entries(all).filter(([k,v])=>k!==uid&&v&&!v.m&&(v.v||1)===NETVER&&Math.abs((v.rating||1000)-me.rating)<=win&&mine&&(v.ts<mine.ts||(v.ts===mine.ts&&k<uid))).sort((a,b)=>Math.abs(a[1].rating-me.rating)-Math.abs(b[1].rating-me.rating));
    for(const [k,v] of cands){if(!alive)return;
     const lock=await F.rtTx(rr('queue/'+uid+'/m'),c=>c?undefined:'busy');if(!lock.committed)return; // someone picked us
     const mid=newId(),opp={uid:k,name:v.name,lvl:v.lvl,rating:v.rating||1000};
@@ -1598,7 +1694,7 @@ function findRanked(){const F=FB,uid=ONL.user.uid,me=meInfo(),t0=Date.now();let 
 
 function openFriend(){ovShow('FRIEND MATCH','<p>Play a friend anywhere. One of you makes a room and the other types its code. Friend matches do not change your rank.</p><button class="pri" data-a="c">MAKE A ROOM</button><form data-f="j"><label>ROOM CODE</label><input name="c" maxlength="5" autocapitalize="characters" autocomplete="off" style="text-transform:uppercase"><p class="err"></p><button>JOIN ROOM</button></form><button data-a="b">BACK</button>',
  {c:makeRoom,j:async f=>{const code=f.c.value.trim().toUpperCase(),er=f.querySelector('.err');if(code.length!==5){er.textContent='Codes are 5 letters.';return}er.textContent='Joining...';
-   try{const F=FB,me=meInfo(),room=(await F.get(rr('rooms/'+code))).val();if(!room||room.m){er.textContent='No open room with that code.';return}if(room.uid===me.uid){er.textContent='That is your own room.';return}
+   try{const F=FB,me=meInfo(),room=(await F.get(rr('rooms/'+code))).val();if(!room||room.m){er.textContent='No open room with that code.';return}if(room.uid===me.uid){er.textContent='That is your own room.';return}if((room.v||1)!==NETVER){er.textContent=verMsg(room.v);return}
     const mid=newId();await F.set(rr('matches/'+mid),matchDoc(mid,{uid:room.uid,name:room.name,lvl:room.lvl,rating:room.rating},me,'friend'));
     const got=await F.rtTx(rr('rooms/'+code),c=>c===null?null:!c.m?Object.assign(c,{m:mid}):undefined);if(!(got.committed&&got.snapshot.val()&&got.snapshot.val().m===mid)){F.remove(rr('matches/'+mid)).catch(()=>{});er.textContent='Someone else joined first.';return}netJoin(mid,1)}catch(e){er.textContent=e.message}},b:openOnline},openOnline)}
 async function makeRoom(){const F=FB,A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';let code='';for(let i=0;i<5;i++)code+=A[(Math.random()*A.length)|0];
@@ -1693,9 +1789,17 @@ function netFinish(S,NG,w,why){const net=NG.net;if(net.over)return;net.over=true
  saveProf();pushCloud(true);
  if(S.mode==='tour'&&S.onResult&&why!=='desync')S.onResult(w<0?S.side:w);
  go(NetResult(S,{won,w,dr,why,xp:m.xp,m}))}
-function NetResult(S,r){const t1=tierOf(PROF.rating||1000);return{t:0,init(){playSong('sel');if(r.won)SFX.cheer()},
- update(){this.t++;const e=MI(2);if(this.t>60&&(e.ok||e.bk)){SFX.ok();this.go()}},tap(){if(this.t>60){SFX.ok();this.go()}return true},
- go(){if(S.mode==='tour'&&S.back){S.back();return}if(S.mode==='ranked')openOnline();else S.back()},
+function NetResult(S,r){const t1=tierOf(PROF.rating||1000),canRM=S.mode==='friend'&&r.why!=='left'&&r.why!=='desync';return{t:0,sel:0,rm:null,
+ init(){playSong('sel');if(r.won)SFX.cheer();if(canRM)this.rmInit()},
+ rmInit(){const F=FB,base='rooms/rm_'+S.mid,R0=this.rm={opp:null,mine:null,done:false,making:false};
+  R0.un=F.onValue(rr(base),async s=>{const v=s.val()||{};if(R0.done)return;R0.opp=v['a'+(1-S.side)];if(R0.opp==null)R0.opp=null;
+   if(v.m){R0.done=true;R0.un();if(S.side===0)setTimeout(()=>F.remove(rr(base)).catch(()=>{}),4000);SFX.ok();netJoin(v.m,S.side,{back:S.back});return}
+   if(S.side===0&&R0.mine===true&&R0.opp===true&&!R0.making){R0.making=true;try{const mid=newId();await F.set(rr('matches/'+mid),matchDoc(mid,S.M.p0,S.M.p1,'friend'));await F.set(rr(base+'/m'),mid)}catch(e){R0.making=false}}})},
+ vote(y){const F=FB,R0=this.rm;if(!R0||R0.done)return;R0.mine=y;const me=rr('rooms/rm_'+S.mid+'/a'+S.side);F.set(me,y).catch(()=>{});if(y)F.onDisconnect(me).set(false);else{R0.done=true;if(R0.un)R0.un()}},
+ pick(i){if(i===0){if(!this.rm||this.rm.opp===false||this.rm.mine){SFX.bad();return}SFX.ok();this.vote(true)}else{SFX.back();this.go()}},
+ update(){this.t++;const e=MI(2);if(this.t<=60)return;if(canRM){if(e.l||e.r){this.sel^=1;SFX.sel()}if(e.ok)this.pick(this.sel);else if(e.bk)this.pick(1);return}if(e.ok||e.bk){SFX.ok();this.go()}},
+ tap(x,y){if(this.t<=60)return true;if(canRM){if(y>270)this.pick(x<400?0:1);return true}SFX.ok();this.go();return true},
+ go(){if(this.rm&&!this.rm.done)this.vote(false);if(S.mode==='tour'&&S.back){S.back();return}if(S.mode==='ranked')openOnline();else S.back()},
  draw(){X.fillStyle='#1a0a2e';X.fillRect(0,0,W,H);const c=S.chars[r.won?S.side:1-S.side]||S.chars[0];
   X.save();X.translate(150,300);X.scale(1.6,1.6);const J=bones(r.won?M(PO.win,{fa1:160+S0(FR*.15)*10}):PO.idle,1,S.chars[S.side].sz);drawBody(S.chars[S.side],J,0,-J.my,{});X.restore();
   tx(r.why==='desync'?'NO CONTEST':r.won?'YOU WIN!':r.w<0?'DRAW':'YOU LOSE',400,40,24,r.won?'#5ee07a':'#ff3d6e');
@@ -1703,20 +1807,24 @@ function NetResult(S,r){const t1=tierOf(PROF.rating||1000);return{t:0,init(){pla
   if(r.why==='left')tx('YOUR OPPONENT LEFT THE MATCH',400,100,8,'#ffd23f');if(r.why==='desync')tx('THE GAMES FELL OUT OF SYNC',400,100,8,'#ffd23f');
   if(S.mode==='ranked'&&r.why!=='desync'){tx('RANK',400,130,8,'#a99abf');tx(t1[1]+' '+Math.round(PROF.rating),400,146,16,t1[2]);tx((r.dr>=0?'+':'')+r.dr,400,170,12,r.dr>=0?'#5ee07a':'#ff3d6e')}
   if(r.xp)xpBox(r.xp,270,200,260,this.t);
-  if(this.t>60&&FR%40<26)tx(isTouch()?'TAP TO CONTINUE':pressOk(),400,300,BIG?12:8,'#ffd23f')}}}
+  if(canRM){const R0=this.rm||{},on=this.t>60,on0=on&&R0.opp!==false&&!R0.mine,on2=n=>on&&this.sel===n;
+   const st=R0.opp===false?S.opp.name.toUpperCase()+' LEFT':R0.mine&&R0.opp?'STARTING...':R0.mine?'WAITING FOR '+S.opp.name.toUpperCase()+'...':R0.opp?S.opp.name.toUpperCase()+' WANTS A REMATCH!':'';
+   if(st)tx(st,400,276,8,R0.opp===false?'#ff3d6e':'#5ee07a');
+   [['REMATCH',340,on0],['LEAVE',460,on]].forEach(([s,x,ok],i)=>{if(on2(i)){X.fillStyle='rgba(255,61,110,.3)';X.fillRect(x-56,292,112,22)}tx((on2(i)?'> ':'')+s,x,298,BIG?12:8,ok?(on2(i)?'#ffd23f':'#ffffff'):'#5a4a6a')})}
+  else if(this.t>60&&FR%40<26)tx(isTouch()?'TAP TO CONTINUE':pressOk(),400,300,BIG?12:8,'#ffd23f')}}}
 const S0=Math.sin;
 
 // ---------- online tournaments
 function openTours(){ovBusy('TOURNAMENTS',openOnline);const F=FB;
  F.get(F.rtQuery(rr('tours'),F.orderByChild('state'),F.equalTo('open'))).then(s=>{const now=Date.now(),v=s.val()||{};
-  const list=Object.entries(v).filter(([k,t])=>t&&now-(t.ts||0)<30*60000).sort((a,b)=>b[1].ts-a[1].ts).slice(0,12);
+  const list=Object.entries(v).filter(([k,t])=>t&&(t.v||1)===NETVER&&now-(t.ts||0)<30*60000).sort((a,b)=>b[1].ts-a[1].ts).slice(0,12);
   const rows=list.map(([k,t])=>'<button data-a="j" data-id="'+esc(k)+'">'+esc(t.name)+' &nbsp; '+Object.keys(t.pl||{}).length+'/'+t.size+'</button>').join('');
   ovShow('TOURNAMENTS','<p>Join a bracket with other players. When it fills up, everyone fights their way through live matches. The champion earns a trophy and big XP.</p><div class="row"><button class="pri" data-a="c4">NEW 4-PLAYER</button><button class="pri" data-a="c8">NEW 8-PLAYER</button></div><p class="gold">OPEN TOURNAMENTS</p>'+(rows||'<p class="small">None open right now. Start one!</p>')+'<button data-a="r">REFRESH</button><button data-a="b">BACK</button>',
    {c4:()=>makeTour(4),c8:()=>makeTour(8),j:b=>joinTour(b.dataset.id),r:openTours,b:openOnline},openOnline)}).catch(e=>ovErr('TOURNAMENTS',e.message,openOnline))}
 async function makeTour(size){const F=FB,me=meInfo(),r=F.push(rr('tours'));
- try{await F.set(r,{name:(PROF.name+"'S CUP").toUpperCase(),size,host:me.uid,ts:F.rtNow(),state:'open',pl:{[me.uid]:{name:me.name,lvl:me.lvl,rating:me.rating,t:Date.now()}}});tourLobby(r.key)}catch(e){ovErr('TOURNAMENTS',e.message,openTours)}}
+ try{await F.set(r,{name:(PROF.name+"'S CUP").toUpperCase(),size,v:NETVER,host:me.uid,ts:F.rtNow(),state:'open',pl:{[me.uid]:{name:me.name,lvl:me.lvl,rating:me.rating,t:Date.now()}}});tourLobby(r.key)}catch(e){ovErr('TOURNAMENTS',e.message,openTours)}}
 async function joinTour(tid){const F=FB,me=meInfo();ovBusy('JOINING',openTours);
- try{const res=await F.rtTx(rr('tours/'+tid),t=>{if(t===null)return null;if(t.state!=='open')return;t.pl=t.pl||{};if(t.pl[me.uid])return t;if(Object.keys(t.pl).length>=t.size)return;t.pl[me.uid]={name:me.name,lvl:me.lvl,rating:me.rating,t:Date.now()};
+ try{const res=await F.rtTx(rr('tours/'+tid),t=>{if(t===null)return null;if(t.state!=='open'||(t.v||1)!==NETVER)return;t.pl=t.pl||{};if(t.pl[me.uid])return t;if(Object.keys(t.pl).length>=t.size)return;t.pl[me.uid]={name:me.name,lvl:me.lvl,rating:me.rating,t:Date.now()};
    if(Object.keys(t.pl).length===t.size){const ids=Object.keys(t.pl);for(let i=ids.length-1;i>0;i--){const j=(Math.random()*(i+1))|0;[ids[i],ids[j]]=[ids[j],ids[i]]}t.order=ids;t.state='run';t.started=Date.now()}return t});
   if(!res.committed||!res.snapshot.val()||!(res.snapshot.val().pl||{})[me.uid]){ovErr('TOURNAMENTS','That tournament is full or has already started.',openTours);return}tourLobby(tid)}catch(e){ovErr('TOURNAMENTS',e.message,openTours)}}
 function tourLobby(tid){const F=FB,uid=ONL.user.uid;let un=null;
