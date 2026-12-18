@@ -1337,7 +1337,7 @@ const DAILY=[
  {n:'LAND 3 FINISHERS',g:3,f:(m,me)=>me.finN||0},
  {n:'WIN 5 ROUNDS',g:5,f:(m,me)=>me.wins||0},
  {n:'LAND A 5-HIT COMBO',g:1,f:(m,me)=>(me.bestC||0)>=5?1:0},
- {n:'BEAT THE CPU ON HARD OR EXPERT',g:1,f:(m,me,o,w)=>w&&o.ai&&!o.ai.dummy&&(o.ai.lvl!=null?o.ai.lvl:OPT.diff)>=2?1:0},
+ {n:'BEAT THE CPU ON HARD OR MASTER',g:1,f:(m,me,o,w)=>w&&o.ai&&!o.ai.dummy&&(o.ai.lvl!=null?o.ai.lvl:OPT.diff)>=2?1:0},
  {n:'PLAY 2 ONLINE MATCHES',g:2,f:m=>m.cfg.net?1:0},
  {n:'WIN WITHOUT LOSING A ROUND',g:1,f:(m,me,o,w)=>w&&!o.wins?1:0},
  {n:'WIN A MATCH AS @C',g:1,f:(m,me,o,w,d)=>w&&(me.c.base||me.c.n)===d.c?1:0},
