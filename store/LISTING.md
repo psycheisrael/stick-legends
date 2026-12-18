@@ -11,7 +11,7 @@ Stick Legends
 ## Short description (80 characters max)
 
 ```
-Retro stick-figure fighting: 39 fighters, specials, finishers and online ranked.
+Retro stick-figure fighting: 40 fighters, specials, finishers and online ranked.
 ```
 
 ## Full description
@@ -19,9 +19,9 @@ Retro stick-figure fighting: 39 fighters, specials, finishers and online ranked.
 ```
 Pick your legend and fight!
 
-Stick Legends is a fast retro fighting game. Every stick figure fights in its own style: boxers, samurai, knights, Vikings, ninjas, Muay Thai fighters, African warriors, a cowboy, a soldier, a cyborg and more.
+Stick Legends is a fast retro fighting game. Every stick figure fights in its own style: boxers, samurai, knights, Vikings, ninjas, Muay Thai fighters, African warriors, a cowboy, a soldier, a cyborg, a mystic who bends gravity and more.
 
-39 FIGHTERS, EACH ONE DIFFERENT
+40 FIGHTERS, EACH ONE DIFFERENT
 • Unique moves, stats and weapons for every fighter
 • Charge up a SPECIAL and unleash it: Vanishing Strike, Fan the Hammer, Hurricane Kick, Earth Shaker, Siberian Suplex and more
 • Land COMBO FINISHERS for big damage
@@ -31,11 +31,11 @@ GAME MODES
 • VS CPU on 4 difficulty levels, from Easy to Master
 • Tournaments and Gauntlet
 • Local 2-player
-• Training mode with a move list for every fighter
+• Training mode with input history, damage readouts and a move list for every fighter
 
 PLAY ONLINE
 • Ranked matches with a rank rating and leaderboards
-• Make a private room and share the code to fight your friends, then rematch with one tap
+• Make a private room and send your friends an invite link, then rematch with one tap
 • Online tournaments
 
 LEVEL UP
@@ -45,7 +45,7 @@ LEVEL UP
 16 STAGES
 Moonlit dojo, Bangkok ring, castle gates, frozen fjord, colosseum, neon rooftop, demon volcano, savanna sunset, a Wild West town at high noon, the Sahara at night, a jungle temple, the Great Wall, a cyber lab and more.
 
-Made for touch screens with on-screen controls. Also works with a game controller or keyboard. Plays offline too.
+Made for touch screens, with on-screen controls you can move and resize. Also works with a game controller or keyboard. Plays offline too.
 ```
 
 ## Images (in this folder)

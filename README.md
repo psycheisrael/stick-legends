@@ -4,9 +4,10 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
 
 ## Features
 
-- **Fighters:** 39, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg), plus VEKTOR the cyborg.
+- **Fighters:** 40, each with its own style, including Muay Thai, boxing, karate, samurai, knight, viking, escrima, luchador, gunslinger, Aztec jaguar warrior, Mongol archer, kalaripayattu, kusarigama, bartitsu, and African warriors (Zulu, Maasai, Agojie of Dahomey, Dambe boxer, Ethiopian shotel swordsman, Tuareg), plus VEKTOR the cyborg and ZAHIR the mystic.
 - **Gun fighters:** DUSTY the cowboy and SARGE the soldier shoot instead of punching. Every shot uses ammo, and you hold special to reload. Crouch to duck under standing shots. DUSTY's special is DEAD EYE: he marks six targets and fires at all of them. SARGE's special is an AIRSTRIKE: he throws a smoke marker and bombs fall on that spot.
 - **Cyborg:** VEKTOR is a heavy armoured machine. He has a laser eye, a rocket fist that flies out and comes back, a piston punch, and the HYPER BEAM special.
+- **Mystic:** ZAHIR is fast and hard to pin down but has little health. PHANTOM STEP blinks him through his rival, MIND ORB is a slow orb that drifts after them, and his special ASTRAL COLLAPSE opens a gravity well that drags the rival in and then implodes.
 - **Signature moves:** every fighter has two moves only they have, on back + punch and back + kick. They recharge after use, and two small boxes next to the meter light up when they're ready. Examples:
   - SHADE the ninja throws a fan of shuriken, or vanishes into smoke and reappears wherever you steer him.
   - KAEDE throws kunai and scatters caltrops. SARGE throws grenades and plants landmines. DUSTY throws dynamite and dodge-rolls through attacks.
@@ -24,9 +25,11 @@ A retro arcade fighting game with stick figures. Everything is in one HTML file,
   - Knocking a rival into the wall bounces them back for more hits.
   - Below 30% health you go into rage and hit harder.
 - **Stages:** 16, from a moonlit dojo and a Bangkok ring to a savanna at sunset, a Wild West town at high noon, the Sahara at night, a jungle temple, the Great Wall and a cyborg lab.
-- **Online:** ranked 1v1 matches with rank tiers from Bronze to Legend, friend matches with a room code and instant rematches, 4 and 8-player online tournaments, and global leaderboards. Live matches connect the two players directly. Sign in with email or play as a guest. See [ONLINE.md](ONLINE.md) to switch it on.
+- **Online:** ranked 1v1 matches with rank tiers from Bronze to Legend, friend matches with a room code or an invite link and instant rematches, 4 and 8-player online tournaments, and global leaderboards. Live matches connect the two players directly. If that connection drops, the match carries on through the server, and a short outage pauses the fight instead of ending it. Sign in with email or play as a guest. See [ONLINE.md](ONLINE.md) to switch it on.
 - **Levels and XP:** every match earns XP, online or offline. Level up from Rookie to Legend. Your profile tracks wins, perfect rounds, finishers, best combo and favourite fighter.
 - **Daily challenges:** three new challenges every day, such as winning as a named fighter or on a named stage, for bonus XP. Your progress shows on the main menu and in your profile.
+- **Training mode:** shows your input history with frame counts, the damage of your last hit and combo, and your best combo.
+- **Settings:** screen shake on or off, full or low effects for slower phones, and on phones you can move and resize the d-pad and buttons (Options → Touch controls).
 - **Specials:** a super move once your meter is full. Holding special charges the meter faster, but you take more damage while charging.
 - **Modes:** VS CPU, Online, VS Player 2, Tournament, 2P Tournament, Gauntlet, Training and Move List.
 - **Phones:** a handheld-style touch controller, menus you can tap, and in-game tips plus a How to Play screen.
