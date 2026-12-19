@@ -33,7 +33,7 @@ You do this once. It takes about 15 minutes.
 ## 5. Create the live-match database (Realtime Database)
 
 1. Left menu: **Build → Realtime Database → Create Database**.
-2. Pick the location closest to your players, then **Start in locked mode**.
+2. Pick the location closest to your players, then **Start in locked mode**. Live matches that can't connect directly are passed through this database, so its location matters. For players in Africa or Europe, choose **Belgium (europe-west1)**. If the project already has a database in the wrong place, create another one from the **⋮** menu (this needs the Blaze plan) and put its address in `databaseURL`.
 3. Open the **Rules** tab, delete what's there, paste the contents of `database.rules.json`, and click **Publish**.
 4. Go back to **Project settings** (the gear icon) and copy the config again. It now includes a `databaseURL` line.
 
